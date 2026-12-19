@@ -2,21 +2,6 @@
 
 FinTech portfolio project exploring whether macroeconomic event information can improve forecasts of S&P 500 volatility. The research combines market time-series features with event text representations and evaluates Transformer-based forecasting against baseline models.
 
-## Project structure
-
-```text
-.
-??? docs/
-?   ??? content_redacted.docx   # Thesis document copy with student ID removed
-??? notebooks/
-?   ??? Data_Collection.ipynb  # Market and macro-event data collection / preparation
-?   ??? Model.ipynb            # Feature engineering, model training, and evaluation
-??? presentations/
-?   ??? KLTN - Ph?m Nguy?n Nh?t Duy.pdf
-??? README.md
-??? requirements.txt
-??? .gitignore
-```
 
 ## Research workflow
 
