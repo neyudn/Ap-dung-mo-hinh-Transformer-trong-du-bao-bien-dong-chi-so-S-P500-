@@ -1,0 +1,20 @@
+# Data acquisition and processing
+yfinance
+pandas
+numpy
+statsmodels
+beautifulsoup4
+python-dateutil
+undetected-chromedriver
+
+# NLP embeddings
+transformers
+torch
+
+# Modeling and evaluation
+arch
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
